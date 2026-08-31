@@ -1,6 +1,6 @@
 # Privacy Policy for RTMC_bot
 
-This Privacy Policy governs the collection, use, and sharing of information by RTMC_bot ("the Bot"), a Discord bot operated by its developer (Discord: @__domen__). It applies to any Discord server on which the Bot is installed. By using the Bot, or by being present on a server where the Bot operates, you agree to the terms of this Privacy Policy.
+This Privacy Policy governs the collection, use, and sharing of information by RTMC_bot ("the Bot"), a Discord bot operated by its developer (Discord: `@__domen__`). It applies to any Discord server on which the Bot is installed. By using the Bot, or by being present on a server where the Bot operates, you agree to the terms of this Privacy Policy.
 
 ## Information We Collect
 
@@ -28,7 +28,7 @@ Data is stored locally in files on infrastructure controlled by the Bot's operat
 
 ## Your Rights
 
-We do not currently offer an automated self-service tool for data deletion. To request deletion of your data, contact the Bot's operator directly (Discord: @__domen__), or any administrator of the relevant server, who will forward the request to the operator — only the operator has access to the Bot's data. Requests are handled manually and honored within a reasonable timeframe.
+We do not currently offer an automated self-service tool for data deletion. To request deletion of your data, contact the Bot's operator directly (Discord: `@__domen__`), or any administrator of the relevant server, who will forward the request to the operator — only the operator has access to the Bot's data. Requests are handled manually and honored within a reasonable timeframe.
 
 ## Children's Privacy
 
@@ -40,7 +40,7 @@ We may update this Privacy Policy from time to time, and we will post the update
 
 ## Contact Us
 
-If you have any questions or concerns about this Privacy Policy, or wish to make a data request, please contact the Bot's operator (Discord: @__domen__), or the administrators/moderators of the Discord server on which you encountered the Bot, who will forward your message to the operator.
+If you have any questions or concerns about this Privacy Policy, or wish to make a data request, please contact the Bot's operator (Discord: `@__domen__`), or the administrators/moderators of the Discord server on which you encountered the Bot, who will forward your message to the operator.
 
 ## Effective Date
 
