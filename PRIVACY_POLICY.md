@@ -1,47 +1,64 @@
 # Privacy Policy for RTMC_bot
 
-This Privacy Policy governs the collection, use, and sharing of information by RTMC_bot ("the Bot"), a Discord bot operated by its developer (Discord: `@__domen__`). It applies to any Discord server on which the Bot is installed. By using the Bot, or by being present on a server where the Bot operates, you agree to the terms of this Privacy Policy.
+RTMC_bot ("the Bot") is a private utility and moderation bot for the RTMC design-catalog community on Discord. It is operated by a single developer (Discord: `@__domen__`, "the operator") and runs only on servers the operator manages. This policy explains what data the Bot processes, why, where it is kept, for how long, and how to request deletion.
 
-## Information We Collect
+## What the Bot processes and why
 
-We collect and/or process content you send on servers where the Bot operates — including backups of server users' content: when forum posts are archived, content written by any member of the server is saved, not only by administrators. We also collect general information about users — such as Discord user IDs, usernames, and server/channel information — as well as any information you give us through your use of the Bot's features (for example, information a server administrator enters when performing a moderation action).
+- **Message content in forum posts and channels.** The Bot reads message text, attachments and embeds to:
+  - archive or move forum posts on staff request, re-posting their content into another forum on the same server;
+  - make scheduled backups of the main server's forums;
+  - calculate forum post statistics (message, word and character counts);
+  - let moderators delete messages that match a filter (text pattern, link, attachment, embed, mention);
+  - reply with direct links to files posted in designated channels.
+- **Spam trap.** When someone posts in the designated honeypot channel, the Bot deletes that user's recent messages and mutes them. Up to 20 of the deleted messages, each shortened to 500 characters, are posted to a staff-only log channel.
+- **Moderation.** User IDs, moderator IDs, reasons and timestamps of mutes and trap actions.
+- **Server membership.** The Bot looks up members by ID to check staff roles, show names, and re-apply an active mute when a muted user leaves and rejoins the server.
 
-## How We Use Your Information
+The Bot does not use data for advertising, profiling or selling, and does not use it to train AI or machine-learning models.
 
-We use this information exclusively to operate the Bot's features — including moderation (detecting and responding to spam, raids, and rule violations), archiving content on request, and general server administration. We do not use your information for advertising, personalization, or any form of monetization, and we do not use it to train machine learning or AI models.
+## Legal basis (GDPR)
 
-## Legal Basis (GDPR)
+For users in the EU/UK, the legal basis for processing is **legitimate interest**: the Bot cannot run its moderation, archiving and backup features without processing user IDs and, where needed, message content. Data is processed only to the extent these features require.
 
-For users in the EU/UK, our legal basis for processing is **legitimate interest**: the Bot needs to process Discord user IDs, server/channel IDs, and, where applicable, message content for its features (moderation, archiving, etc.) to function at all. Users interact with the server and the Bot voluntarily, and data is processed only to the extent needed for the features enabled on that server — nothing beyond that is collected.
+## What is stored, where, and for how long
 
-## Sharing Your Information
+All files are JSON or ZIP files on a self-hosted server controlled by the operator. No third-party cloud database is used. Only the operator has access to the server.
 
-We do not sell or share your personal information with third parties. We may disclose your information in response to legal process or a request from a law enforcement agency or regulatory authority.
+| Data | Retention |
+|---|---|
+| Forum backups of the main server: post titles, author names and IDs, message text, attachments up to 25 MB | Only the 5 most recent snapshots are kept (one every 5 days, about 25 days in total). Older snapshots are deleted automatically. |
+| Active mutes: user ID, end time, reason, moderator ID | Deleted automatically when the mute ends |
+| Mute history | Up to 100 records per user |
+| Spam-trap history: user ID, time, number of deleted messages (not their text), mute length | Up to 200 records per user |
+| Archive and move history: thread ID and title, author ID, who performed the action, time | Kept until deleted on request |
+| Configuration: role, channel and staff user IDs | While the configuration is in use |
+| Technical application logs | Rotated, at most 5 × 5 MB |
 
-## Data Retention & Opt-Out
+Data that the Bot only computes for a single command, such as statistics, converted files and temporary file lists, is not saved and is discarded after the command finishes.
 
-We retain your information for as long as you remain a member of a server using the Bot, or as required to provide the Bot's services. There is no individual opt-out from data collection while you remain a member — this is inherent to how the Bot's moderation and utility features work. The only way to stop data from being collected about you is to leave the server. We will delete your information upon a valid request (see "Your Rights" below) or when it is no longer needed.
+## Who can see the data
 
-## Data Security
+- **The operator** has access to all stored files.
+- **Server administrators** of the main server can download the latest forum backup through a bot command.
+- **Server staff** can see the moderation log channel, including the deleted spam messages it contains.
+- Posts that the Bot archives or moves are public on the server like any other post. Their attachments are re-uploaded to a storage channel on the same server.
 
-Data is stored locally in files on infrastructure controlled by the Bot's operator (self-hosted, not a third-party cloud database), written atomically to prevent corruption. Access to the Bot's data is limited to its operator — server administrators do not have access to this data. We take reasonable measures to protect your information from unauthorized access, alteration, or destruction; however, no security measure is perfect, and we cannot guarantee absolute security.
+Data is not sold or shared with third parties. It may be disclosed only if required by law.
 
-## Your Rights
+## Deleting your data
 
-We do not currently offer an automated self-service tool for data deletion. To request deletion of your data, contact the Bot's operator directly (Discord: `@__domen__`), or any administrator of the relevant server, who will forward the request to the operator — only the operator has access to the Bot's data. Requests are handled manually and honored within a reasonable timeframe.
+To request deletion of your data, contact the operator on Discord (`@__domen__`) or ask any administrator of the server to forward your request. Requests are handled manually within 30 days. Content that the Bot posted in Discord channels, such as archived posts and log messages, can be removed by the server staff or the operator on request.
 
-## Children's Privacy
+## Children
 
-The Bot is not intended for use by anyone under 13 years old, consistent with Discord's own minimum age requirement. If we become aware that we hold data belonging to a child under this age, it will be deleted promptly upon request.
+The Bot is not intended for anyone under Discord's minimum age. Data of such users is deleted on request.
 
-## Changes to this Policy
+## Changes
 
-We may update this Privacy Policy from time to time, and we will post the updated policy at this same location. Your continued use of the Bot after changes are made indicates your acceptance of the revised policy.
+This policy may be updated. The current version is always available at this link.
 
-## Contact Us
+## Contact
 
-If you have any questions or concerns about this Privacy Policy, or wish to make a data request, please contact the Bot's operator (Discord: `@__domen__`), or the administrators/moderators of the Discord server on which you encountered the Bot, who will forward your message to the operator.
+Discord: `@__domen__`
 
-## Effective Date
-
-This Privacy Policy is effective as of September 1, 2026.
+*Last updated: December 5, 2026.*
